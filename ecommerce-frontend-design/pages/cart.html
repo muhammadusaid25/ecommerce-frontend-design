@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../css/cart.css">
+    <title>Cart</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <header>
+        <div class="container">
+
+            <div class="logo"><i class="fa-solid fa-bag-shopping"></i>Brand</div>
+
+            <!-- <div class="search">
+                <input type="text" placeholder="Search">
+
+                <label for="">All Category
+
+                    <select name="" id="">
+                        <option value=""></option>
+                    </select>
+
+                </label>
+
+                <button>Search</button>
+            </div> -->
+
+            <nav class="nav">
+                <div class="nav-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </div>
+
+                <div class="nav-item">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Message</span>
+                </div>
+
+                <div class="nav-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Orders</span>
+                </div>
+
+                <div class="nav-item">
+                    <i class="fa-solid fa-cart-arrow-down"></i>
+                    <a href="../pages/cart.html"> My Cart</a>
+                </div>
+
+            </nav>
+
+
+        </div>
+    </header>
+
+    <!-- Cart  -->
+
+    <div class="page">
+        <h2 class="cart-heading">My cart (3)</h2>
+
+        <!-- MAIN GRID -->
+        <div class="cart-layout">
+
+            <!-- LEFT CART -->
+            <div class="cart-left">
+
+                <!-- ITEM -->
+                <div class="cart-item">
+                    <img src="../images/shirt.png" />
+                    <div class="item-details">
+                        <h4>T-shirts with multiple colors, for men and lady</h4>
+                        <p>Size: medium, Color: blue, Material: Plastic</p>
+                        <p class="seller">Seller: Artel Market</p>
+                        <div class="item-links">
+                            <button class="remove">Remove</button>
+                            <button class="save">Save for later</button>
+                        </div>
+                    </div>
+                    <div class="item-price">$78.99</div>
+                    <select>
+                        <option>Qty: 1</option>
+                        <option>Qty: 5</option>
+                        <option>Qty: 10</option>
+                    </select>
+                </div>
+
+
+                <div class="cart-item">
+                    <img src="../images/hodie.png" />
+                    <div class="item-details">
+                        <h4>T-shirts with multiple colors, for men and lady</h4>
+                        <p>Size: medium, Color: blue, Material: Plastic</p>
+                        <p class="seller">Seller: Best factory LLC</p>
+                        <div class="item-links">
+                            <button class="remove">Remove</button>
+                            <button class="save">Save for later</button>
+                        </div>
+                    </div>
+                    <div class="item-price">$39.00</div>
+                    <select>
+                        <option>Qty: 1</option>
+                        <option>Qty: 5</option>
+                        <option>Qty: 10</option>
+                    </select>
+                </div>
+
+
+                <div class="cart-item">
+                    <img src="../images/cout.png" />
+                    <div class="item-details">
+                        <h4>T-shirts with multiple colors, for men and lady</h4>
+                        <p>Size: medium, Color: blue, Material: Plastic</p>
+                        <p class="seller">Seller: Artel Market</p>
+                        <div class="item-links">
+                            <button class="remove">Remove</button>
+                            <button class="save">Save for later</button>
+                        </div>
+                    </div>
+                    <div class="item-price">$170.50</div>
+                    <select>
+                        <option>Qty: 1</option>
+                        <option>Qty: 5</option>
+                        <option>Qty: 10</option>
+                    </select>
+                </div>
+
+                <!-- FOOTER -->
+
+                <div class="cart-actions">
+                    <button class="back"><i class="fa fa-arrow-left"></i> Back to shop</button>
+                    <button class="clear">Remove all</button>
+                </div>
+
+                <!-- FEATURES -->
+
+                <div class="features">
+                    <div class="feature">
+                        <i class="fa fa-lock"></i>
+                        <div>
+                            <strong>Secure payment</strong>
+                            <span>Have you ever finally just</span>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fa fa-headset"></i>
+                        <div>
+                            <strong>Customer support</strong>
+                            <span>Have you ever finally just</span>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fa fa-truck"></i>
+                        <div>
+                            <strong>Free delivery</strong>
+                            <span>Have you ever finally just</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SUMMARY -->
+            <div class="cart-right">
+                <p class="coupon-title">Have a coupon?</p>
+                <div class="coupon-box">
+                    <input placeholder="Add coupon" />
+                    <button>Apply</button>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal:</span><span>$1403.97</span>
+                </div>
+                <div class="summary-row red">
+                    <span>Discount:</span><span>- $60.00</span>
+                </div>
+                <div class="summary-row green">
+                    <span>Tax:</span><span>+ $14.00</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total:</span><span>$1357.97</span>
+                </div>
+
+                <button class="checkout-btn">Checkout</button>
+
+                <div class="payment-icons">
+                    <img src="../images/paypal.png" alt="">
+                    <img src="../images/applepay.png" alt="">
+                    <img src="../images/visa.png" alt="">
+                    <img src="../images/debitcard.png" alt="">
+                    <img src="../images/americanexpress.png" alt="">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SAVED -->
+        <div class="saved">
+            <h3>Saved for later</h3>
+            <div class="saved-grid">
+                <div class="saved-card">
+                    <img src="../images/3.png">
+                    <p>$99.50</p>
+                    <span>GoPro HERO 4K Action Camera - Black</span>
+                    <a>Move to cart</a>
+                </div>
+                <div class="saved-card">
+                    <img src="../images/6.png">
+                    <p>$99.50</p>
+                    <span>GoPro HERO 4K Action Camera - Black</span>
+                    <a>Move to cart</a>
+                </div>
+                <div class="saved-card">
+                    <img src="../images/image 35.png">
+                    <p>$99.50</p>
+                    <span>GoPro HERO 4K Action Camera - Black</span>
+                    <a>Move to cart</a>
+                </div>
+                <div class="saved-card">
+                    <img src="../images/7.png">
+                    <p>$99.50</p>
+                    <span>GoPro HERO 4K Action Camera - Black</span>
+                    <a>Move to cart</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- BANNER -->
+        <div class="discount-banner">
+            <div>
+                <h4>Super discount on more than 100 USD</h4>
+                <p>Have you ever finally just write dummy info</p>
+            </div>
+            <button>Shop now</button>
+        </div>
+
+    </div>
+
+
+    <!-- Footer Section  -->
+
+    <footer class="footer">
+
+        <div class="foot">
+
+            <div class="foot-i">
+
+                <div class="brand">
+
+
+                    <i id="footbrand-icon" class="fa-solid fa-bag-shopping"></i>Brand
+                </div>
+                <p>Best information about the company gies here but now lorem ipsum is</p>
+
+                <div class="icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+
+            </div>
+
+            <div class="foot-links">
+                <h1 class="f-h1">About</h1>
+                <h5 class="f-h5">About Us</h5>
+                <h5 class="f-h5">Find Store</h5>
+                <h5 class="f-h5">Category</h5>
+                <h5 class="f-h5">Blogs</h5>
+            </div>
+
+            <div class="foot-links">
+                <h1 class="f-h1">Partnership</h1>
+                <h5 class="f-h5">About Us</h5>
+                <h5 class="f-h5">Find Store</h5>
+                <h5 class="f-h5">Category</h5>
+                <h5 class="f-h5">Blogs</h5>
+            </div>
+
+            <div class="foot-links">
+                <h1 class="f-h1">Information</h1>
+                <h5 class="f-h5">Help Center</h5>
+                <h5 class="f-h5">Find Store</h5>
+                <h5 class="f-h5">Category</h5>
+                <h5 class="f-h5">Blogs</h5>
+            </div>
+
+            <div class="foot-links">
+                <h1 class="f-h1">For Users</h1>
+                <h5 class="f-h5">About Us</h5>
+                <h5 class="f-h5">Find Store</h5>
+                <h5 class="f-h5">Category</h5>
+                <h5 class="f-h5">Blogs</h5>
+            </div>
+
+            <div class="foot-links">
+                <h1 class="f-h1">Get App</h1>
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg">
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Ecommerce.
+        </div>
+    </footer>
+
+
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
